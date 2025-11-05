@@ -17,7 +17,7 @@ knitr::opts_chunk$set(echo = TRUE)
 
 Welcome to Census Data Fundamentals in R! Our goals for today's workshop are:
 
-1.  Understand the basic features of census data and learn how to navigate the interface of the [data.census.gov](data.census.gov) website
+1.  Understand the basic features of census data and learn how to navigate the interface of the [data.census.gov](https://data.census.gov/) website
 2.  Learn how to use the `tidycensus` package to quickly download data from the Census API using the functions `get_decennial()`, `get_acs()`, and `get_pums()`
 3.  Produce data visualizations and explore real-world research questions using census data
 
@@ -108,9 +108,9 @@ Tabulation units are generally nested: counties are nested within states, census
 
 ![](../images/levels.png)
 
-## 1.4 [data.census.gov](data.census.gov)
+## 1.4 [data.census.gov](https://data.census.gov/)
 
-You can also download census data by going to the U.S. Census Bureau's purpose-built data interface, [data.census.gov](data.census.gov). This interface can be useful for exploring what census data are available, but is also fairly clunky and makes it difficult to download data in the optimal format for analysis.
+You can also download census data by going to the U.S. Census Bureau's purpose-built data interface, [data.census.gov](https://data.census.gov/). This interface can be useful for exploring what census data are available, but is also fairly clunky and makes it difficult to download data in the optimal format for analysis.
 
 Check out the slides in the file `lessons/data_census_gov.pdf` for more information about how to use the web interface.
 
@@ -191,7 +191,7 @@ This table features three columns:
 
 -   `name`: The internal census code for each variable. This is what we'll ultimately use to request variables from the census API!
 
--   `label`: The name of the variable. These names may use `!!` to separate the names of categories and subcategories (and even sub-subcategories), much like the dropdown arrows from the [data.census.gov](data.census.gov) interface.
+-   `label`: The name of the variable. These names may use `!!` to separate the names of categories and subcategories (and even sub-subcategories), much like the dropdown arrows from the [data.census.gov](https://data.census.gov/) interface.
 
 -   `concept`: The table that the variable belongs to, which tells us the topic that the variable is referring to.
 
@@ -765,7 +765,7 @@ In this workshop, we learned:
 
 -   Why census data is valuable for answering a variety of research questions
 
--   The interface of the Census Bureau data website, [data.census.gov](data.census.gov)
+-   The interface of the Census Bureau data website, [data.census.gov](https://data.census.gov/)
 
 -   How to find variable names, download summary tables, and visualize summary tables from the Decennial Census and American Community Survey
 
